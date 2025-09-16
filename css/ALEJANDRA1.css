@@ -1,0 +1,84 @@
+.container {
+    background-color: rgb(247, 218, 223);
+}
+
+.containerhijo {
+    background-color: rgb(235, 247, 236);
+}
+
+.color {
+    background-color: rgb(247, 218, 223);
+}
+
+.body {
+    background-color: #dee5ec;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 220px;
+    transition: transform 0.5s ease;
+    border-radius: 10px;
+}
+
+.card.animate {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.row {
+    justify-content: center;
+}
+
+.person-img {
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.frase {
+    color: palevioletred;
+}
+.banner { /*MARICIELO*/
+    font-size: 50px;
+     font-family: "Caprasimo", serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(247, 140, 158);
+}
+
+.letra {
+     font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal ;
+  color: rgb(75, 45, 194);
+    
+
+}
+.letra2 {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 523;
+    font-style: normal;
+    font-size: 22px;
+    padding: 0px 150px 0px 150px;
+
+
+}
+.present   {
+    border: 5px solid rgb(255, 255, 255);
+    background-color:  rgb(255, 243, 249);
+ border-radius: 30px;
+ margin: 0px 100px ;
+ 
+}
+
+.present2   {
+     border: 5px solid rgb(255, 255, 255);
+    background-color:  rgb(255, 243, 249);
+ border-radius: 50px;
+ margin: 10px 70px auto;
+ padding: 5px;
+}
